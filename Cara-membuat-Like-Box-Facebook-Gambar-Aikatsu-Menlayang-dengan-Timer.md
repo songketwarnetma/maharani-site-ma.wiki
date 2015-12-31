@@ -7,7 +7,7 @@ Pilih Tata Letak / Layout
 Klik Add Gadget
 Pilih HTML/JavaScript
 Letakkan code ini pada bagian Konten, pada bagian Judul dikosongkan
-[BinBox](https://binbox.io/5Umqb#yMB5W5L4)
+[BinBox](http://binbox.io/QTtt8#Fkt0XW40)
 [Kafepaste](http://kafepaste.com/247/)
 
 Keterangan :
