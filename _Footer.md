@@ -1,1 +1,1 @@
-Ini Maharani Template Terbaru Superminima
+Blog [Maharani Template Terbaru Superminima](http://maharanitemplate-ma-minima.blogspot.com/) Di Maharani Collection
